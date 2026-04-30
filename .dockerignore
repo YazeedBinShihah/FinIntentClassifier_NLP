@@ -1,0 +1,8 @@
+results/
+checkpoint-*/
+data/
+.venv/
+__pycache__/
+.git/
+*.bin
+*.pt
